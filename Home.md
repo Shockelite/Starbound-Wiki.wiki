@@ -1,11 +1,11 @@
 ### Permissions
 **Account:**
 * Guest
-  * [About](../About)
+  * [About](/About)
 * Registered
   * NA
 * Assistant
-  * [Admin](../Admin)
+  * [Admin](/Admin)
 * Moderator
   * NA
 * Administrator
