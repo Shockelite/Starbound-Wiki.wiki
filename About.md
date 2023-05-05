@@ -15,8 +15,8 @@ If a player is signed-in, some account information will show.
 
 **Account Information:**
 * Username
-* Rank
-* Muted characters _`Self`_
+* Current rank
+* [Muted](./Mute) characters _`Self`_
 
 **Location Information:**
 * Warp coordinates _`Self(Not Visitor)`_
@@ -24,9 +24,9 @@ If a player is signed-in, some account information will show.
 * Age _`Self`_
 * Visits _`Self`_
 * Owner _`Self`_
-* Trusted accounts _`Self(Trusted, Owner)`_
-* Allowed accounts _`Self(Trusted, Owner)`_
-* Denied characters _`Self(Trusted, Owner)`_
+* [Trusted](./Trust) accounts _`Self(Trusted, Owner)`_
+* [Allowed](./Allow) accounts _`Self(Trusted, Owner)`_
+* [Denied](./Deny) characters _`Self(Trusted, Owner)`_
 * Current permission _`Self`_
 * Current flags _`Self`_
 
