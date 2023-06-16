@@ -1,6 +1,17 @@
 ### Description
 Get information about a character, account, and location.
 
+***
+### Syntax
+`/about [character]`
+
+***
+### Examples
+1. `/about` Get all information about your character.
+2. `/about Mimic` Get information about another character with the name of "Mimic" if they are online.
+
+***
+### Result
 **Character Information:**
 * Full name
   * This includes colors codes (`^` is replaced by `*`)
@@ -29,12 +40,3 @@ If a player is signed-in, some account information will show.
 * [Denied](./Deny) characters _`Self(Trusted, Owner)`_
 * Current permission _`Self`_
 * Current flags _`Self`_
-
-***
-### Syntax
-`/about [character]`
-
-***
-### Examples
-1. `/about` Get all information about your character.
-2. `/about Mimic` Get information about another character with the name of "Mimic" if they are online.
