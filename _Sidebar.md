@@ -5,7 +5,7 @@
 
 ### Game Commands
 * General
-  * About
+  * [[About | Command-About]]
   * Admin
   * Afk
   * BlockToMe
