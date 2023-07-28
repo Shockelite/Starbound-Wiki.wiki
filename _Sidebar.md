@@ -150,3 +150,5 @@
 
 ### Other Resources
 * [Discord](https://discord.gg/5nnzbrf)
+* [[Account Permissions | Enum-AccountPermissions]]
+* [[Location Permissions | Enum-LocationPermissions]]
