@@ -6,7 +6,7 @@
 ### Game Commands
 * General
   * [[About | Command-About]]
-  * Admin
+  * [[Admin | Command-Admin]]
   * Afk
   * BlockToMe
   * BlockToShip
