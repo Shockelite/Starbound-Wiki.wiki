@@ -19,6 +19,10 @@ There are 5 account types in total that increase in overall permission. Your cur
 
 ***
 
+### Character Context Permissions
+* `Self        ` - If the targeted character is yourself.
+* `Has Nickname` - If character currently has a nickname applied.
+
 ### Location Types
 * `Player Ship     `
 * `Celestial System`
@@ -28,7 +32,3 @@ There are 5 account types in total that increase in overall permission. Your cur
 Starbound has more built-in world types that are deemed _unimportant_.
 
 ***
-
-### Character Context Permissions
-* `Self        ` - If the targeted character is yourself.
-* `Has Nickname` - If character currently has a nickname applied.
