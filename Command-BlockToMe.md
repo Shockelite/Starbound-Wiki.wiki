@@ -1,5 +1,5 @@
 ### Description
-Allow or deny other players from teleporting directly to **you** using your UUID or party.
+Allow or deny other characters from teleporting directly to **you** using your UUID or party.
 
 _This does not block [[assistant, moderator, or administrator | Definitions#character-account-permissions]] accounts._
 
