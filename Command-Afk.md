@@ -4,6 +4,10 @@ The "AFK" command allows you to set your status as "Away from Keyboard" (AFK). B
 _This command overwrites automatic AFK mode._
 
 ***
+### Aliases
+`away`, `brb`
+
+***
 ### Syntax
 `/afk [true|false]`
 
