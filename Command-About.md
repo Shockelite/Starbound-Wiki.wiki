@@ -2,6 +2,10 @@
 Get information about a character, account, and location.
 
 ***
+### Aliases
+`whoami`, `serverwhoami`, `whereami`, `whereis`
+
+***
 ### Syntax
 `/about [character]`
 
