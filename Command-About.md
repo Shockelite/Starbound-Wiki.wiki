@@ -3,7 +3,7 @@ Get information about a character, account, and location.
 
 ***
 ### Aliases
-`whoami`, `serverwhoami`, `whereami`, `whereis`
+`/whoami`, `/serverwhoami`, `/whereami`, `/whereis`
 
 ***
 ### Syntax
@@ -11,8 +11,8 @@ Get information about a character, account, and location.
 
 ***
 ### Examples
-1. `/about` Get all information about your character.
-2. `/about Mimic` Get information about another character with the name of "Mimic" if they are online.
+* `/about      ` Get all information about your character.
+* `/about Mimic` Get information about another character with the name of "Mimic" if they are online.
 
 ***
 ### Result
