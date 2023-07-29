@@ -4,18 +4,18 @@
 * `Trusted ` - Location **is** [[claimed | Command-Claim]], and character **is** [[trusted | Command-Trust]] by _Owner_.
 * `Owner   ` - Location **is** [[claimed | Command-Claim]], and character **is** the _Owner_.
 
-These permissions are applied when you visit a location within Starbound. Your current permissions are visible in the [[About | Command-About]] command.
+These permissions are applied when you visit a location within Starbound. Your current permissions are visible in the [[about | Command-About]] command.
 
 ***
 
 ### Character Account Permissions
 * `Guest        ` - Default.
-* `Registered   ` - Authenticated with the [[Login | Command-Login]] command.
-* `Assistant    ` - Use [[Teleport | Command-Teleport]] on other characters, access to audit logs.
-* `Moderator    ` - Bypass [[Mute | Command-Mute]], gains [[owner | Definitions#character-location-permissions]]-like permission on all locations but [[player ships | Definitions#location-types]]. 
+* `Registered   ` - Authenticated with the [[login | Command-Login]] command.
+* `Assistant    ` - Use [[teleport | Command-Teleport]] on other characters, access to audit logs.
+* `Moderator    ` - Bypass [[mute | Command-Mute]], gains [[owner | Definitions#character-location-permissions]]-like permission on all locations but [[player ships | Definitions#location-types]]. 
 * `Administrator` - Debug commands.
 
-There are 5 account types in total that increase in overall permission. 
+There are 5 account types in total that increase in overall permission. Your current permissions are visible in the [[about | Command-About]] command.
 
 ***
 
