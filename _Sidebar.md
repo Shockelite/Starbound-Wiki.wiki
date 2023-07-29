@@ -136,10 +136,7 @@
 ***
 
 ### Json
-* [1](one)
-* [2](two)
-* [3](three)
-* [4](four)
+* None Listed
 
 ***
 
@@ -148,4 +145,8 @@
 
 ### Other Resources
 * [Discord](https://discord.gg/5nnzbrf)
-* [[Condition Types | Enum-Conditions]]
+* [[Definitions | Definitions]]
+  * [[Character Location Permissions | Definitions#character-location-permissions]]
+  * [[Character Account Permissions | Definitions#character-account-permissions]]
+  * [[Character Context Permissions | Definitions#character-context-permissions]]
+  * [[Location Types | Definitions#location-types]]
