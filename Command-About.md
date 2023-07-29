@@ -11,8 +11,8 @@ Get information about a character, account, and location.
 
 ***
 ### Examples
-* `/about      ` Get all information about your character.
-* `/about Mimic` Get information about another character with the name of "Mimic" if they are online.
+* `/about      ` - Get all information about your character.
+* `/about Mimic` - Get information about another character with the name of "Mimic" if they are online.
 
 ***
 ### Result
