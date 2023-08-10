@@ -2,7 +2,7 @@
 Provides a list or specific help for commands.
 
 > ℹ️ **Info**  
-> This is a vanilla command but has been modified to work with the proxy more efficiently.
+> This vanilla command has been modified to work with the proxy more efficiently.
 
 ***
 ### Aliases
