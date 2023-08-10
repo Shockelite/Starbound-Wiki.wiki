@@ -1,16 +1,16 @@
 ### Description
-Toggle your active admin status. 
+Enable and disable admin mode. This command toggles your current admin status.
 
-_This command is only allowed for [[moderator, or administrator | Definitions#character-account-permissions]] accounts._
+> ℹ️ **Info**  
+> This command is unmodified and forwarded directly to the Starbound server process.
+
+***
+### Required Permissions
+* Account: [[Moderator | Definitions#character-account-permissions]], [[Administrator | Definitions#character-account-permissions]]
+* Location: _None_
 
 ***
 ### Syntax
 `/admin`
 
-***
-### Examples
-* `/admin` - Toggle current admin status.
 
-
-***
-_This is an unmodified Starbound command._
