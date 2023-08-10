@@ -2,7 +2,7 @@
 Enable and disable admin mode. This command toggles your current admin status.
 
 > ℹ️ **Info**  
-> This command is unmodified and forwarded directly to the Starbound server process.
+> This vanilla command is unmodified.
 
 ***
 ### Required Permissions
