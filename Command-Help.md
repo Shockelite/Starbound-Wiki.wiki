@@ -29,7 +29,7 @@ Provides a list or specific help for commands.
 <details>
 <summary>/help roll</summary> 
 
-* In-depth description about the command [[/roll. | Command-Roll.]]
+* In-depth description about the command [[/roll. | Command-Roll]].
 
 </details>
 
