@@ -1,7 +1,13 @@
 ### Description
-Allow or deny other characters from teleporting directly to **you** using your UUID or party.
+Allow or deny other characters from teleporting directly to you using your UUID or party. This does not block staff.
 
-_This does not block [[assistant, moderator, or administrator | Definitions#character-account-permissions]] accounts._
+> ℹ️ **Info**  
+> This command is not available in vanilla Starbound servers.
+
+***
+### Required Permissions
+* Account: [[Registered | Definitions#character-account-permissions]], [[Assistant | Definitions#character-account-permissions]], [[Moderator | Definitions#character-account-permissions]], [[Administrator | Definitions#character-account-permissions]]
+* Location: _None_
 
 ***
 ### Syntax
@@ -9,6 +15,23 @@ _This does not block [[assistant, moderator, or administrator | Definitions#char
 
 ***
 ### Examples
-* `/blocktome      ` - Toggle your current setting.
-* `/blocktome true ` - Block other characters from warping directly to you.
-* `/blocktome false` - Allow other characters to warp directly to you.
+<details>
+<summary>/blocktome</summary> 
+
+* Toggle your current setting.
+
+</details>
+<details>
+<summary>/blocktome true</summary> 
+
+* Block other characters from directly teleporting to you.
+
+</details>
+<details>
+<summary>/blocktome false</summary> 
+
+* Allow other characters to teleport to you.
+
+</details>
+
+
