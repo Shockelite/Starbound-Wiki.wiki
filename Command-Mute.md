@@ -22,7 +22,7 @@ Hides new messages from certain character. After a player has been muted, you wi
 <details>
 <summary>/mute</summary> 
 
-* Get list of all characters muted on signed-in account.
+* Get list of all characters muted on the currently signed-in account.
 
 </details>
 <details>
