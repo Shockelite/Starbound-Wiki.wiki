@@ -2,7 +2,7 @@
 Unequip all items.
 
 > ℹ️ **Info**  
-> This command is unmodified and forwarded directly to the Starbound server process.
+> This vanilla command is unmodified.
 
 ***
 ### Syntax
