@@ -1,5 +1,8 @@
 ### Description
-Get information about a character, account, and location.
+Retrieves various server-side information about characters. This combines several conventional commands.
+
+> ℹ️ **Info**  
+> This command is not available in vanilla Starbound servers.
 
 ***
 ### Aliases
@@ -7,12 +10,22 @@ Get information about a character, account, and location.
 
 ***
 ### Syntax
-`/about [character]`
+`/about [character(name|id)]`
 
 ***
 ### Examples
-* `/about      ` - Get all information about your character.
-* `/about Mimic` - Get information about another character with the name of "Mimic" if they are online.
+<details>
+<summary>/about</summary> 
+
+* Get information about your character, account, and location.
+
+</details>
+<details>
+<summary>/about Mimic</summary> 
+
+* Get information about the connected player with the character name Mimic.
+
+</details>
 
 ***
 ### Result
@@ -31,16 +44,16 @@ If a player is signed-in, some account information will show.
 **Account Information:**
 * Username
 * Current rank
-* [Muted](./Mute) characters _`Self`_
+* [[Muted | Command-Mute]] characters _`Self`_
 
 **Location Information:**
-* Warp coordinates _`Self(Not Visitor)`_
+* Warp coordinates _`Self(Explorer, Trusted, Owner)`_
 * Name
 * Age _`Self`_
 * Visits _`Self`_
 * Owner _`Self`_
-* [Trusted](./Trust) accounts _`Self(Trusted, Owner)`_
-* [Allowed](./Allow) accounts _`Self(Trusted, Owner)`_
-* [Denied](./Deny) characters _`Self(Trusted, Owner)`_
+* [[Trusted | Command-Trust]] accounts _`Self(Trusted, Owner)`_
+* [[Allowed | Command-Allow]] accounts _`Self(Trusted, Owner)`_
+* [[Denied | Command-Deny]] characters _`Self(Trusted, Owner)`_
 * Current permission _`Self`_
 * Current flags _`Self`_
