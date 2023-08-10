@@ -1,7 +1,13 @@
 ### Description
-Allow or deny other characters from teleporting directly to your **ship** using your UUID or party.
+Allow or deny other players from teleporting directly to your ship using UUID or party. This does not block staff.
 
-_This does not block [[assistant, moderator, or administrator | Definitions#character-account-permissions]] accounts._
+> ℹ️ **Info**  
+> This command is not available in vanilla Starbound servers.
+
+***
+### Required Permissions
+* Account: [[Registered | Definitions#character-account-permissions]], [[Assistant | Definitions#character-account-permissions]], [[Moderator | Definitions#character-account-permissions]], [[Administrator | Definitions#character-account-permissions]]
+* Location: _None_
 
 ***
 ### Syntax
@@ -9,6 +15,23 @@ _This does not block [[assistant, moderator, or administrator | Definitions#char
 
 ***
 ### Examples
-* `/blocktoship      ` - Toggle your current setting.
-* `/blocktoship true ` - Block other characters from warping directly to your ship.
-* `/blocktoship false` - Allow other characters to warp directly to your ship.
+<details>
+<summary>/blocktoship</summary> 
+
+* Toggle your current setting.
+
+</details>
+<details>
+<summary>/blocktoship true</summary> 
+
+* Block other players from directly teleporting to your ship.
+
+</details>
+<details>
+<summary>/blocktoship false</summary> 
+
+* Allow other players to teleport to your ship.
+
+</details>
+
+
