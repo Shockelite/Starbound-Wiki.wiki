@@ -22,7 +22,7 @@ Login to account and grant access to account-wide features and retainable settin
 <details>
 <summary>/login shock beetlejuice</summary> 
 
-* Login as username shock. Surely the password wouldn't be that easy right?
+* Login to the account with username shock. Surely the password wouldn't be that easy right?
 * If a wrong password was given, you will be sent a hint if available.
 
 </details>
