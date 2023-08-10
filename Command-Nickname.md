@@ -2,7 +2,7 @@
 Change the name of the character, nicknames are saved and will retain after disconnecting. Nickname changes are announced publicly.
 
 > ℹ️ **Info**  
-> This is a vanilla command but has been modified to work with the proxy more efficiently.
+> This vanilla command has been modified to work with the proxy more efficiently.
 
 ***
 ### Aliases
