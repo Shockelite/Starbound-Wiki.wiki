@@ -22,3 +22,7 @@ Download a location file if your supplied account has permission to do so. The f
 
 * Export the world using the standard warp of the location.
 </details>
+
+![export-example](https://github.com/Shockelite/Starbound-Wiki/assets/8532382/13aa94eb-00e3-4bdc-963e-5d69cf0219c3)
+
+
