@@ -6,7 +6,6 @@
 ### Game Commands
 * General
   * [[About | Command-About]]
-  * [[Admin | Command-Admin]]
   * [[Afk | Command-Afk]]
   * [[BlockToMe | Command-BlockToMe]]
   * [[BlockToShip | Command-BlockToShip]]
@@ -57,7 +56,7 @@
   * [[Import | Command-Import]]
   * [[Kick | Command-Kick]]
   * [[Monsters | Command-Monsters]]
-  * [[Name | Command-Name]]
+  * [[Public | Command-Public]]
   * [[Owned | Command-Owned]]
   * [[Protect | Command-Protect]]
   * _[[Reaction | Command-Reaction]]_
@@ -97,6 +96,7 @@
   * [[ToggleLayer | Command-ToggleLayer]]
   * [[UpgradeShip | Command-UpgradeShip]]
 * Admin
+  * [[Admin | Command-Admin]]
   * [[Audit | Command-Audit]]
   * [[Ban | Command-Ban]]
   * [[Dungeon | Command-Dungeon]]
