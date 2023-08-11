@@ -1,5 +1,5 @@
 ### Description
-Set item in essential slot with item id. Available vanilla essentials: beamaxe, inspectiontool, painttool, wiretool
+Set item in essential slot with item id.
 
 > ℹ️ **Info**  
 > This vanilla command is unmodified.
@@ -11,18 +11,21 @@ Set item in essential slot with item id. Available vanilla essentials: beamaxe, 
 ***
 ### Examples
 <details>
-<summary>GiveEssentialItem</summary> 
+<summary>/giveessentialitem beamaxe wiretool</summary> 
 
-*  beamaxe wiretool
 * Put your beamaxe tool in your wiretool slot.
 
 </details>
 <details>
-<summary>GiveEssentialItem</summary> 
+<summary>/giveessentialitem wiretool wiretool</summary> 
 
-*  wiretool wiretool
 * To undo your mistake.
 
 </details>
 
-
+***
+### Essential Item Types:
+* beamaxe
+* inspectiontool
+* painttool
+* wiretool
