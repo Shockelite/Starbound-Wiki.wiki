@@ -10,7 +10,7 @@ Download a location file if your supplied account has permission to do so. The f
 <details>
 <summary>/export (Cool Beans) (Shock) (Pa$sW0rd)</summary> 
 
-* Export the world using the unique name of the location.
+* Export the world using the unique [[/name | Command-Name]] of the location.
 </details>
 <details>
 <summary>/export (#3) (Shock) (Pa$sW0rd)</summary> 
