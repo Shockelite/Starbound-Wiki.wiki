@@ -56,9 +56,9 @@
   * [[Import | Command-Import]]
   * [[Kick | Command-Kick]]
   * [[Monsters | Command-Monsters]]
-  * [[Public | Command-Public]]
   * [[Owned | Command-Owned]]
   * [[Protect | Command-Protect]]
+  * [[Public | Command-Public]]
   * _[[Reaction | Command-Reaction]]_
   * [[Regen | Command-Regen]]
   * [[Restore | Command-Restore]]
