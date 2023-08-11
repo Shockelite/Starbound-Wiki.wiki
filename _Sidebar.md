@@ -60,9 +60,11 @@
   * [[Name | Command-Name]]
   * [[Owned | Command-Owned]]
   * [[Protect | Command-Protect]]
+  * _[[Reaction | Command-Reaction]]_
   * [[Regen | Command-Regen]]
   * [[Restore | Command-Restore]]
   * [[Save | Command-Save]]
+  * _[[Smash | Command-Smash]]_
   * [[Spawn | Command-Spawn]]
   * [[Trust | Command-Trust]]
   * [[Whitelist | Command-Whitelist]]
