@@ -37,7 +37,7 @@
   * [[Thanks | Command-Thanks]]
   * [[Whisper | Command-Whisper]]
 * Location
-  * [[Activty | Command-Activty]]
+  * [[Activity | Command-Activity]]
   * [[Allow | Command-Allow]]
   * [[BlockContainers | Command-BlockContainers]]
   * [[BlockDamage | Command-BlockDamage]]
