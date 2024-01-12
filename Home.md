@@ -1,1 +1,1 @@
-This wiki page is dedicated for the Surrealment Starbound Proxy. Commands are in progress.
+This wiki page is dedicated for the Surrealment Starbound Proxy.
